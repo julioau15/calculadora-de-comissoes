@@ -6,7 +6,7 @@ public class ComissoesApp {
     public static void main(String[] args) {
         System.out.println("Iniciando o programa...");
 
-        Vendedor a = new Vendedor();
-        a.receberDados();
+        Vendedor vendedor = new Vendedor();
+        vendedor.receberDados();
     }
 }
